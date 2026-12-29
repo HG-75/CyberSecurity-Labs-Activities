@@ -46,6 +46,10 @@ For the final investigation, I used Splunk to verify a new employee's onboarding
 
 ---
 
+### Result 
+
+![result](./Result.png)
+
 
 ## 📝 Key Takeaway
 This lab helped me understand how Active Directory events can be monitored through Splunk and how account creation, group membership changes, and Kerberos authentication activity can be correlated during a SOC investigation.
