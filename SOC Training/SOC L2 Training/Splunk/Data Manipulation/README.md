@@ -70,3 +70,7 @@ In this room, I explored how Splunk processes raw machine data and transforms it
 ## 💡 Key Takeaway
 This room helped me understand how proper data parsing, field extraction, and normalization make machine data more useful for security analysis. I also learned the importance of masking sensitive information to protect data while maintaining its value for investigation and monitoring.
 
+---
+
+> QXV0aG9yOiBodHRwczovL2dpdGh1Yi5jb20vSEctNzU=
+

@@ -54,3 +54,7 @@ Worked through the guided in-browser training application and followed its scena
 ## 💡 Key Takeaway
 
 This room helped me understand how responsibilities evolve from basic alert monitoring and triage towards deeper investigations, detection improvements, and handling urgent security incidents.
+
+---
+
+> QXV0aG9yOiBodHRwczovL2dpdGh1Yi5jb20vSEctNzU=

@@ -48,3 +48,7 @@ Most Commonly Sold Initial Access Type by Initial Access Brokers
 ### Result
 
 ![Result](Result.png)
+
+---
+
+> QXV0aG9yOiBodHRwczovL2dpdGh1Yi5jb20vSEctNzU=

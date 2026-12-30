@@ -51,9 +51,5 @@ In this lab, I explored how to investigate different Windows Server security act
 
 ---
 
-
-## 📝 Key Takeaway
-This lab helped me understand how to investigate Windows Server activity by analyzing multiple log sources in Splunk. I learned the importance of correlating IIS, Exchange, VPN, Windows Security, and Sysmon events to identify suspicious activity and support incident investigations.
-
----
+> QXV0aG9yOiBodHRwczovL2dpdGh1Yi5jb20vSEctNzU=
 

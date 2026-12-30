@@ -66,3 +66,7 @@ The DFIR simulation covered similar reporting improvements, focusing on clear, f
 **AI can assist with report writing, but the SOC Analyst remains the decision-maker.**
 
 Clear communication, evidence-based findings, and actionable recommendations are essential when handling security incidents.
+
+---
+
+> QXV0aG9yOiBodHRwczovL2dpdGh1Yi5jb20vSEctNzU=

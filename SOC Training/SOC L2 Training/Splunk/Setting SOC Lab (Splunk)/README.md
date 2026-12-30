@@ -58,3 +58,7 @@ In this room, I learned how to install and configure Splunk Enterprise and the S
 ## 💡 Key Takeaway
 This room helped me understand how Splunk collects, forwards, and centralizes logs from Linux systems. It gave me practical experience with SIEM deployment and log management, building a foundation for further Splunk-based monitoring, detection, and investigation.
 
+---
+
+> QXV0aG9yOiBodHRwczovL2dpdGh1Yi5jb20vSEctNzU=
+

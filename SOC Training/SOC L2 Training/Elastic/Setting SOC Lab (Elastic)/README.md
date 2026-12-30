@@ -67,3 +67,7 @@ Processors
 ### Creating Kibana Visualizations
 
 ![Visualization](./CreatedVisualization.png)
+
+---
+
+> QXV0aG9yOiBodHRwczovL2dpdGh1Yi5jb20vSEctNzU=
